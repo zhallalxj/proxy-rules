@@ -3,7 +3,7 @@
 # Facebook: https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Shadowrocket/Facebook/Facebook.list
 # Muse: https://github.com/Lxp1986/rules-and-scripts/blob/master/shadowrocket/muse/muse.list
 # Meta: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/classical/meta.yaml
-# TOTAL: 608
+# TOTAL: 609
 DOMAIN-SUFFIX,aboutfacebook.com
 DOMAIN-SUFFIX,accessfacebookfromschool.com
 DOMAIN-SUFFIX,accountkit.com
@@ -608,7 +608,8 @@ DOMAIN-SUFFIX,fb.gg
 DOMAIN-SUFFIX,fb.watch
 DOMAIN-SUFFIX,fbwat.ch
 DOMAIN-SUFFIX,tfbnw.net
-DOMAIN-SUFFIX,graph.instagram.com
-DOMAIN-SUFFIX,graph-fallback.instagram.com
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,analytics.facebook.com
 DOMAIN-SUFFIX,pixel.facebook.com
+DOMAIN-SUFFIX,graph.instagram.com
+DOMAIN-SUFFIX,graph-fallback.instagram.com
