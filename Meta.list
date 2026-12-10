@@ -599,8 +599,8 @@ DOMAIN,accountscenter.meta.com
 DOMAIN,meta.graph.meta.com
 DOMAIN,ar.graph.meta.com
 DOMAIN,nest-static.fbcdn.net
-DOMAIN,developers.facebook.com
 DOMAIN,fbcdn-a.akamaihd.net
+DOMAIN,developers.facebook.com
 DOMAIN-SUFFIX,atmeta.com
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,threads.com
@@ -609,7 +609,7 @@ DOMAIN-SUFFIX,fb.gg
 DOMAIN-SUFFIX,fb.watch
 DOMAIN-SUFFIX,fbwat.ch
 DOMAIN-SUFFIX,tfbnw.net
-DOMAIN-SUFFIX,graph.instagram.com
-DOMAIN-SUFFIX,graph-fallback.instagram.com
 DOMAIN-SUFFIX,analytics.facebook.com
 DOMAIN-SUFFIX,pixel.facebook.com
+DOMAIN-SUFFIX,graph.instagram.com
+DOMAIN-SUFFIX,graph-fallback.instagram.com
