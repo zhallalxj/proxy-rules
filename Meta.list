@@ -3,7 +3,7 @@
 # Facebook: https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Shadowrocket/Facebook/Facebook.list
 # Muse: https://github.com/Lxp1986/rules-and-scripts/blob/master/shadowrocket/muse/muse.list
 # Meta: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/classical/meta.yaml
-# TOTAL: 609
+# TOTAL: 608
 DOMAIN-SUFFIX,aboutfacebook.com
 DOMAIN-SUFFIX,accessfacebookfromschool.com
 DOMAIN-SUFFIX,accountkit.com
@@ -599,17 +599,16 @@ DOMAIN,accountscenter.meta.com
 DOMAIN,meta.graph.meta.com
 DOMAIN,ar.graph.meta.com
 DOMAIN,nest-static.fbcdn.net
-DOMAIN,fbcdn-a.akamaihd.net
-DOMAIN,developers.facebook.com
+DOMAIN-SUFFIX,analytics.facebook.com
 DOMAIN-SUFFIX,atmeta.com
-DOMAIN-SUFFIX,threads.com
-DOMAIN-SUFFIX,threads.net
 DOMAIN-SUFFIX,fb.gg
 DOMAIN-SUFFIX,fb.watch
 DOMAIN-SUFFIX,fbwat.ch
-DOMAIN-SUFFIX,tfbnw.net
-DOMAIN-SUFFIX,vibes.ai
-DOMAIN-SUFFIX,analytics.facebook.com
-DOMAIN-SUFFIX,pixel.facebook.com
-DOMAIN-SUFFIX,graph.instagram.com
 DOMAIN-SUFFIX,graph-fallback.instagram.com
+DOMAIN-SUFFIX,graph.instagram.com
+DOMAIN-SUFFIX,pixel.facebook.com
+DOMAIN-SUFFIX,tfbnw.net
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,vibes.ai
+DOMAIN,fbcdn-a.akamaihd.net
